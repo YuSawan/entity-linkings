@@ -6,12 +6,15 @@
 
 <p align="left">
 <a href="https://pypi.org/project/entity-linkings"><img alt="PyPi" src="https://img.shields.io/pypi/v/entity-linkings"></a>
-<a href="https://github.com/naist-nlp/entity-linkings/blob/main/LICENSE"><img alt="GitHub" src="https://img.shields.io/github/license/naist-nlp/entity-linkings"></a>
-<a href=""><img src="https://github.com/naist-nlp/entity-linkings/actions/workflows/ci.yaml/badge.svg"></a>
+<a href="https://github.com/YuSawan/entity-linkings/blob/main/LICENSE"><img alt="GitHub" src="https://img.shields.io/github/license/YuSawan/entity-linkings"></a>
+<a href="https://github.com/YuSawan/entity-linkings/actions/workflows/ci.yaml"><img alt="CI" src="https://github.com/YuSawan/entity-linkings/actions/workflows/ci.yaml/badge.svg"></a>
+<a href="https://entity-linkings.readthedocs.io/"><img alt="Documentation" src="https://readthedocs.org/projects/entity-linkings/badge/?version=latest"></a>
 </p>
 
+The documentation is at [entity-linkings.readthedocs.io](https://entity-linkings.readthedocs.io/).
+
 > [!NOTE]
-> After 0.5.0, development of *entity-linkings* moves to [YuSawan/entity-linkings](https://github.com/YuSawan/entity-linkings), and this repository will be archived. The package keeps its name on PyPI, so `pip install entity-linkings` keeps working.
+> Development of *entity-linkings* moved here from [naist-nlp/entity-linkings](https://github.com/naist-nlp/entity-linkings) after 0.5.0. The package keeps its name on PyPI, so `pip install entity-linkings` keeps working.
 
 
 ## Installation
@@ -20,12 +23,12 @@
 pip install entity-linkings
 
 # from the source
-git clone git@github.com:naist-nlp/entity-linkings.git
+git clone git@github.com:YuSawan/entity-linkings.git
 cd entity-linkings
 pip install .
 
 # for uv users
-git clone git@github.com:naist-nlp/entity-linkings.git
+git clone git@github.com:YuSawan/entity-linkings.git
 cd entity-linkings
 uv sync
 ```

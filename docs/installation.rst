@@ -11,7 +11,7 @@ From the source:
 
 .. code-block:: sh
 
-   git clone git@github.com:naist-nlp/entity-linkings.git
+   git clone git@github.com:YuSawan/entity-linkings.git
    cd entity-linkings
    pip install .    # or: uv sync
 
